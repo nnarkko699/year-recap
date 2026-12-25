@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Итоги года",
+      "hasCanvas": true,
+      "bodyTextLen": 97,
+      "bodyTextHash": "29eb9b81a76777960a865af52071213297dae3323c228cc17a0ceed318401c90",
+      "bodyTextPrefix": "YEAR RECAP archive chats Электронная почта Пароль привет,ты мне ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Итоги года",
+      "hasCanvas": true,
+      "bodyTextLen": 97,
+      "bodyTextHash": "29eb9b81a76777960a865af52071213297dae3323c228cc17a0ceed318401c90",
+      "bodyTextPrefix": "YEAR RECAP archive chats Электронная почта Пароль привет,ты мне ",
+      "horizontalOverflow": false,
+      "consoleErrors": [
+        "A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:\n\n- A server/client branch `if (typeof window !== 'undefined')`.\n- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.\n- Date formatting in a user's locale which doesn't match the server.\n- External changing data without sending a snapshot of it along with the HTML.\n- Invalid HTML tag nesting.\n\nIt can also happen if the client has a browser extension installed which messes with the HTML before React loaded.\n\n%s%s https://react.dev/link/hydration-mismatch \n\n  ...\n    <TSRComponent>\n      <html lang=\"ru\" suppressHydrationWarning={true}>\n        <head>\n        <body>\n          <PreviewHostBridge>\n          <AuthProvider>\n            <OutletImpl>\n              <Suspense fallback={null}>\n                <MatchImpl routeId=\"/\">\n                  <CatchBoundary getResetKey={function getResetKey} errorComponent={function AppErrorComponent} ...>\n                    <MatchInnerImpl match={{id:\"//\",ssr:true, ...}}>\n                      <Lazy>\n                        <YearArchive>\n                          <canvas>\n                          <div>\n                          <section id=\"login\" aria-label=\"Вход в архив\">\n                            <form className=\"login-card\" id=\"loginForm\" autoComplete=\"off\" noValidate={true}>\n                              <h1>\n                              <p>\n                              <label>\n                              <input\n                                className=\"field login-email\"\n                                id=\"user\"\n                                name=\"email\"\n                                type=\"email\"\n                                placeholder=\"Ваш email\"\n                                autoComplete=\"email\"\n                                required={true}\n-                               style={{caret-color:\"transparent\"}}\n                              >\n                              <div className=\"login-row\">\n                                <label>\n                                <input\n                                  className=\"field\"\n                                  id=\"pass\"\n                                  name=\"pass\"\n                                  type=\"password\"\n                                  placeholder=\"Пароль\"\n                                  autoComplete=\"current-password\"\n                                  required={true}\n-                                 style={{caret-color:\"transparent\"}}\n                                >\n                                ...\n                              ...\n                          ...\n                            <div id=\"archivePage\" className=\"deck maket\" hidden={true}>\n                              <canvas>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section>\n                              <section className=\"screen tone\" id=\"future-let...\">\n                                <img>\n                                <p>\n                                <div className=\"glass form rv\">\n                                  <div>\n                                  <textarea\n                                    id=\"letterBody\"\n                                    placeholder=\"мяу мяу мяу\"\n-                                   style={{caret-color:\"transparent\"}}\n                                  >\n                                  ...\n                                ...\n                              ...\n                          ...\n          ...\n"
+      ],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
